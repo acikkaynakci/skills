@@ -6,7 +6,7 @@ description: Use when the user wants an AI agent in a WhatsApp group that answer
 # WhatsApp group agent
 
 Build a small local program that links to the user's WhatsApp as a linked device and answers in groups when called.
-Speak the user's language. Work in an empty folder; if it is not empty, ask for one.
+Speak the user's language. Work in an empty folder; files of the skill installer (`.claude`, `.agents`, `skills-lock.json`) do not count. If it holds anything else, ask for another folder.
 
 ## 1. Ask first, in one message
 - Name of the agent and its command (default: the name in lower case, `/name`). Accept it with and without accents, in capitals and small letters.
@@ -29,6 +29,7 @@ Tell the user once: this uses an unofficial WhatsApp connection, WhatsApp may re
 - Files: `agent.mjs` connection; `core.mjs` pure functions and the assistant call; `core.test.mjs`; `character.md`; `config.json` (model, effort, daily limit, header); start and stop files (`.cmd` on Windows, `.sh` on Mac and Linux); `.gitignore` with `data/` and `node_modules/`.
 - Sign-in: `useMultiFileAuthState` in `data/auth`. Write the QR code as a picture into `data/qr.html`, which reloads every 3 seconds and says "Connected, write /name on in your group" when linked.
 - Reconnect with growing pauses. 515 (`restartRequired`) after the scan is normal: reconnect at once. On 401 (signed out) or 440 (another copy connected) stop and write why.
+- Loading or checking a file never connects: `agent.mjs` connects only when it is started directly. Before step 5.3 check it with `node --check` only.
 - One copy only (pid file). Ignore messages older than 2 minutes. Never treat own answers as calls: save the message id before sending.
 - Answer in order, at most 5 waiting, 80 answers a day. On an error post a short apology in the group and write details to `data/agent.log`, never message texts.
 

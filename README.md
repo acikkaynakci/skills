@@ -28,7 +28,7 @@ Adını ve karakterini sorar, gerisini kendi kurar. Sen QR kodu okutursun.
 
 - WhatsApp'a resmî olmayan bir yolla bağlanır. WhatsApp bu tür hesapları kısıtlayabilir.
 - Bilgisayarın açıkken çalışır ve kendi Claude ya da ChatGPT planının kotasını kullanır.
-- Claude Code ile Windows'ta denendi. Codex, Mac ve Linux henüz denenmedi.
+- Claude Code ile Windows'ta kurulum, testler ve QR kodu denendi. Codex, Mac ve Linux henüz denenmedi.
 
 Takıldığın yer olursa [Issues](https://github.com/acikkaynakci/skills/issues) bölümüne yaz.
 
