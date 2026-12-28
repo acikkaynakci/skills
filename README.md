@@ -8,7 +8,7 @@ Videolarımda anlattığım ücretsiz skill'ler burada. Kaynağı açık, yüzü
 
 | Skill | Ne yapar | Rehber |
 |---|---|---|
-| [`whatsapp-agent`](skills/whatsapp-agent/SKILL.md) | WhatsApp grubuna adını ve karakterini senin seçtiğin bir yapay zekâ kurar. Link okur, sohbeti hatırlar, API anahtarı istemez. | [Adım adım kurulum](https://claude.ai/artifact/36a9CGV3NEHzkcySKHBHEE) |
+| [`whatsapp-agent`](skills/whatsapp-agent/SKILL.md) | WhatsApp grubuna adını ve karakterini senin seçtiğin bir yapay zekâ kurar. Link okur, sohbeti hatırlar, API anahtarı istemez. | [Adım adım kurulum](https://acikkaynakci.github.io/whatsapp-ajani/) |
 
 ## Kurulum
 
